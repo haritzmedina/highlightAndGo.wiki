@@ -17,6 +17,7 @@ Table of contents
     * [Data validation](#data-validation)
 * [How to modify the data model of the Highlighter (advanced users)](#how-to-modify-the-data-model-of-the-highlighter-advanced-users)
   * [Tags used by the tool](#tags-used-by-the-tool)
+
 Description
 -----------
 
