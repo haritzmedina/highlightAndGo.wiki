@@ -223,3 +223,47 @@ inductive facets, the text placed on the spreadsheet facet value will be
 the highlighted text itself. In addition to the value of the cell, as we
 mentioned before, a hyperlink which redirects to point of the
 highlighted text is set.
+
+### Checking
+#### Conflicts
+
+\[Al-Zubidy17\] states that to reduce bias it is needed a collaboration
+among multiple researchers. One of the functionalities detected in this
+collaboration process is the support for conflict resolution. Conflict
+resolution support is required when multiple reviewers are working on
+the same Primary Study and the differ in the classification of the
+primary study's facet. During data extraction, if multiple reviewers are
+involved, conflicts could arise. A conflict is defined as: when 2 or
+more reviewers have discrepancies in the classification of a certain
+facet for a certain primary study. Highlight&Go infers from annotations
+made by the reviewer team the possible conflicts. Conflicts are detected
+for monovalued and multivalued facets, when the selected codes for a PS
+are not the same for all the reviewers. It is displayed in red color in
+the spreadsheet. The conflict can be resolved deleting the annotations
+which belongs to the incorrect coding or just validating the correct
+one. This process should be done after an agreement of the
+reviewers/checkers.
+
+#### Data validation
+
+The data validation is done by a checking process. There are no rules of
+the number of checks required on a SMS/SLR. A terciary study
+\[Budgen18\] mentioned that usually secondary studies don't not clear
+mentioned the percentage of checks, but it states (as an example) that
+5% is very weak. The common procedure is to have more than one
+independent reviewers which later on resolve any differences better than
+only one reviewer.
+
+To validate a code for a facet in a PS, the user clicking on the link
+will go to the paper and the highlighted rationale in Checking mode of
+for the tool. When in this mode, data checkers can validate the mappings
+so far. Now, the highlighter behaves as a kind of index on top of the
+set of highlights conducted for this paper, no matter the reviewer
+person. First, checkers can filter out highlights based on the reviewer.
+In this way, they can know who did what. Second, highlights are indexed
+by facet: click on a code button for the browser to scroll up to
+displaying the first paragraph that endorse this code. If this paragraph
+pertains to a ring, then click on the paragraphs themselves to move
+along the ring. At any moment, the data checker can either validate the
+code (right click) or introduce his own code (by moving to the mapping
+mode).
