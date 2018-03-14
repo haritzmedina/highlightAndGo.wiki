@@ -1,3 +1,22 @@
+Table of contents
+-----------
+* [Description](#description)
+* [Stackeholders](#stackeholders)
+* [Features](#features)
+* [How to use](#how-to-use)
+  * [Requirements](#requirements)
+  * [Configuration](#configuration)
+    * [Spreadsheet layout](#spreadsheet-layout)
+    * [Primary studies definition](#primary-studies-definition)
+      * [PDFs stored in Dropbox](#pdfs-stored-in-dropbox)
+    * [Cell layout](#cell-layout)
+    * [Apply configuration for the tool](#apply-configuration-for-the-tool)
+  * [Mapping](#mapping)
+  * [Checking](#checking)
+    * [Conflicts](#conflicts)
+    * [Data validation](#data-validation)
+* [How to modify the data model of the Highlighter (advanced users)](#how-to-modify-the-data-model-of-the-highlighter-advanced-users)
+  * [Tags used by the tool](#tags-used-by-the-tool)
 Description
 -----------
 
