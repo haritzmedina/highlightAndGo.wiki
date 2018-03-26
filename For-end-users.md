@@ -321,15 +321,24 @@ to change a monovalued facet to a multivalued one:
 
 ### Tags used by the tool
 
--   "slr:facet:<name_of_the_facet>": to set a facet for the highlighter
--   "slr:multivalued": to set a facet as multivalued
--   "slr:inductive": to set a facet as inductive coding for further
-    thematic analysis
--   "slr:code:<name_of_the_code>": to set the name of a code (codes
-    annotations always required to be related with a certain facet using
-    "slr:isCodeOf:<name_of_the_facet>" tag
--   "slr:spreadsheet": it is used to define which one is the google
-    spreadsheet. This tag contains a body with 2 parameters (in [yaml]
-    format)
+-   \"**slr:facet:<name_of_the_facet>**\": to set a facet for the
+    highlighter
+-   \"**slr:multivalued**\": to set a facet as multivalued
+-   \"**slr:inductive**\": to set a facet as inductive coding for
+    further thematic analysis
+-   \"**slr:code:<name_of_the_code>**\": to set the name of a code
+    (codes annotations always required to be related with a certain
+    facet using \"**slr:isCodeOf:<name_of_the_facet>**\" tag
+-   \"**slr:spreadsheet**\": it is used to define which one is the
+    google spreadsheet. This tag contains a body with 2 parameters (in
+    [yaml] format).
+    -   **spreadsheetId**: the id of the google sheet in google drive.
+        In the example below:
+        *1MfznSKgUMP\_B19l\_8lFKu1I9-UNP0cpfby9MHuwzbAg*
+    -   **sheetId**: the id of the sheet where the data extraction is
+        conducted in, look for gid param in the URL of the spreadsheet.
+        In the example below: *679246049*
+
+  <https://docs.google.com/spreadsheets/d/1MfznSKgUMP_B19l_8lFKu1I9-UNP0cpfby9MHuwzbAg/edit#gid=679246049>
 
   [yaml]: http://yaml.org/
