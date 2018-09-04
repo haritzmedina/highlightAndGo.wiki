@@ -251,7 +251,7 @@ highlighted text is set.
 among multiple researchers. One of the functionalities detected in this
 collaboration process is the support for conflict resolution. Conflict
 resolution support is required when multiple reviewers are working on
-the same Primary Study and the differ in the classification of the
+the same Primary Study and they differ in the classification of the
 primary study's facet. During data extraction, if multiple reviewers are
 involved, conflicts could arise. A conflict is defined as: when 2 or
 more reviewers have discrepancies in the classification of a certain
@@ -275,7 +275,7 @@ independent reviewers which later on resolve any differences better than
 only one reviewer.
 
 To validate a code for a facet in a PS, the user clicking on the link
-will go to the paper and the highlighted rationale in Checking mode of
+will go to the paper and the highlighted rationale in Checking mode on
 for the tool. When in this mode, data checkers can validate the mappings
 so far. Now, the highlighter behaves as a kind of index on top of the
 set of highlights conducted for this paper, no matter the reviewer
