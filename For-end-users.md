@@ -1,22 +1,15 @@
 Table of contents
 -----------
 * [Description](#description)
-* [Stackeholders](#stackeholders)
+* [Stakeholders](#stakeholders)
 * [Features](#features)
 * [How to use](#how-to-use)
-  * [Requirements](#requirements)
-  * [Configuration](#configuration)
-    * [Spreadsheet layout](#spreadsheet-layout)
     * [Primary studies definition](#primary-studies-definition)
       * [PDFs stored in Dropbox](#pdfs-stored-in-dropbox)
-    * [Cell layout](#cell-layout)
-    * [Apply configuration for the tool](#apply-configuration-for-the-tool)
   * [Mapping](#mapping)
   * [Checking](#checking)
     * [Conflicts](#conflicts)
     * [Data validation](#data-validation)
-* [How to modify the data model of the Highlighter (advanced users)](#how-to-modify-the-data-model-of-the-highlighter-advanced-users)
-  * [Tags used by the tool](#tags-used-by-the-tool)
 
 Description
 -----------
@@ -26,7 +19,7 @@ a Systematic Literature Review (SLR) or Mapping Study (MS). It records
 your highlights while reading primary studies, and seamlessly populate
 the Google Spreadsheet of your SLR/MS.
 
-Stackeholders
+Stakeholders
 -------------
 
 -   To configure the tool and start working is required at least one
@@ -58,14 +51,12 @@ Features
 
 How to use
 ----------
+See this video to learn how to use Highlight&Go: https://www.youtube.com/watch?v=OIQputVTfvE&feature=emb_logo
 
 ### Requirements
 
-Reviewers and checkers must have an account in [Google Sheets] and in
-[Hypothes.is], and they must use [Google Chrome] as web browser.
-
-Apart from that, it is necessary to install the Chrome Extension
-[Highlight&Go] to get started.
+Reviewers and checkers must have an account in
+[Hypothes.is] or configurable Neo4J server. To create the spreadsheet out from annotations an account in [Google Sheets] is required and they must use [Google Chrome] as web browser. In other browsers it is not still supported spreadsheet generation.
 
 ### Configuration
 
@@ -87,35 +78,10 @@ conducted, which helps readability and further replicability.
   [Hypothes.is]: https://web.hypothes.is/
   [Google Chrome]: https://www.google.com/chrome/browser/desktop/index.html
   [Highlight&Go]: https://chrome.google.com/webstore/detail/highlightgo/bihmalipgnlomidlpekdnoohiejppfmo
-#### Spreadsheet layout
-
-Primary studies and facets are collected in the GSheet along a certain
-pattern. rows stand for primary studies whereas columns correspond to
-classification facets (e.g. Asset type, Evolution Activity) or metadata
-(e.g. Title, Author, etc):
-
--   By convention, columns between **Title and Author account for facet
-    columns**.
--   A facet becomes multivalued if two columns are created. Highlight&Go
-    will add dynamically more columns if required.
--   The range of possible codes for a facet is defined through GSheet
-    Data Validation ([defining a list of items]).
-    -   The data validation restricts the possible values or codes for
-        the classification, the tool will display a button for each
-        possible code for the facet.
-    -   If not defined a data validation, the tool will move the
-        annotated text to the spreadsheet for further thematic analysis
-        process.
-    -   Those data validations must be defined in the cell below of the
-        name of the facet (in the second row of the GSheet, which is
-        also the first primary study row).
-
-You can adapt [the sample google spreadsheet] for your mapping study.
 
 #### Primary studies definition
 
-The **Title column** holds a hyperlink to the article. The tool supports
-two different kind of identifiers for primary studies:
+You should access literature using preferably DOIs, but it is possible to access via URLs or local documents. We recommend you to store and share among reviewers a list of DOIs/URLs with papers to be reviewed (e.g.: in a Spreadsheet or Mendeley group) and access documents always from this list.
 
 -   DOI: the common identifier for white literature. Most part of the
     articles have a DOI, and the tool supports a link with the form
@@ -138,7 +104,7 @@ have the possibility to export the results to csv with all the metadata
 the time required to define PS and its links for Highlight&Go.
 
   [defining a list of items]: https://support.google.com/docs/answer/186103
-  [the sample google spreadsheet]: https://goo.gl/4riiXz
+  [a sample google spreadsheet]: https://goo.gl/4riiXz
 
 ##### PDFs stored in Dropbox
 
@@ -170,24 +136,6 @@ are allowed to modify the spreadsheet cells or modify content as they
 wish, but taking into account that those modifications will be
 overwritten if you make changes (create or delete) on the annotations
 for that facet in that primary study.
-
-#### Apply configuration for the tool
-
-The configuration is as easy as clicking on the Highlight&Go icon while
-viewing the google sheet defined for the data extraction. The tool
-should start analyzing the spreadsheet and if it is correctly defined it
-will generate a Hypothes.is group to start highlighting. If it is not
-correctly defined, it will show a message with the error detected, such
-as, no Author column found or no facets defined. It is not required to
-be defined the primary studies, those can be added dynamically at any
-moment during data extraction process.
-
-Highlight&Go does not support yet redefinition or evolution of facets
-and codes. For that it is convenient to create a new sheet (with
-different name) and start annotating again. See [issue \#8] status.
-
-The configuration step is finished after activating the Highlight&Go
-plugin.
 
   [Dropbox]: https://www.dropbox.com/login
   [its own previewer]: https://drive.google.com/uc?export=view&id=0B8fZiblrWGuGQXJObFR0bTlRN2M
