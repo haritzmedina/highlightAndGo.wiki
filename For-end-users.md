@@ -109,7 +109,7 @@ the time required to define PS and its links for Highlight&Go.
 ##### PDFs stored in Dropbox
 
 Highlight&Go supports PDFs stored in [Dropbox]. Dropbox, by default,
-previews PDFs in [its own previewer]. It is possible to annotate, but
+previews PDFs in its own previewer. It is possible to annotate, but
 its not suitable to work with. For that, Dropbox allow us to view PDFs
 using the native chrome PDF visor (rendering of the raw version of the
 PDF) and annotate using the highlighter. To get the raw version of a PDF
